@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# LLM-facing summary of the site:
+# /llms.txt
+# Full text of the site:
+# /llms-full.txt

@@ -1,0 +1,347 @@
+# APEXX Solar Energy — full site text
+
+This file holds the full text of every page on the APEXX Solar Energy website, in one place, for AI tools and search. Each page starts with its URL and title.
+
+---
+## Page: Home (/index.html)
+
+Makrana's local solar advisor
+# Sunshine thatpays you back.
+Cut your electricity bill with a solar system designed for your home, office or business. APEXX Solar Energy handles the advice, installation, subsidy guidance and maintenance — right here in Makrana.
+Estimate my solar need Talk to an expert
+- Site survey & system design
+- Subsidy & net-meter guidance
+- Rooftop installation & care
+PM Surya Ghar Up to ₹78,000* Central subsidy for eligible homes
+Monthly bill, simplifiedSolar Before After Illustrative example only 5 kW system≈ 20 units / day* ₹45,000+ / kW Off-grid systems start here
+₹78,000 Maximum central subsidy*
+3 Solar system options for every need
+Makrana Local advice, installation and support
+*Indicative figures only. Subsidy depends on eligibility and current scheme rules. Generation and savings depend on site, usage and weather.
+Solar load calculator
+## How much solar do you need?
+Add the appliances you run each day. We calculate your average load and daily kWh requirement, then suggest solar capacity that generates that much electricity each day. Enter your electricity tariff to see your monthly units and estimated bill savings.
+Live estimate
+### Your solar snapshot
+Change the quantities and hours and watch your estimate update.
+Average load 0.74 kW Daily requirement ÷ 24 hours Daily requirement 17.8 kWh/day Energy used in one day Monthly units (30 days) 534 units/month Daily requirement × 30 days Connected load, all appliances on at once3.83 kW
+Estimated current monthly bill ₹4,272 Estimated monthly bill savings ₹4,320 Current bill uses 534 units. Saving uses the 5.0 kW on-grid system's 540 units a month, both at ₹8 per unit.
+Solar capacity to generate your daily requirement
+On-grid solar 5.0kW recommended Generates about 18.0 kWh/day
+Est. cost from ₹3,00,000
+Grid-connected with net metering. Subsidy may apply.
+On-grid + battery inverter 6.0kW recommended Generates about 18.6 kWh/day
+Est. cost from ₹4,20,000
+Adds battery backup for power cuts. Sized for charging losses.
+Fixed charges and subsidy are not included. Solar capacity assumes 4.5 peak sun hours a day after system losses: on-grid generates about 3.6 kWh per kW per day, and on-grid + battery about 3.1 kWh per kW per day. Sizes are rounded up to the next 0.5 kW; the final size follows a site survey.
+Send estimate on WhatsApp Or call 92149 86356 to talk to us
+
+---
+## Page: About Us (/about.html)
+
+Home / About Us
+# Solar advice you can trust. Work you can live with.
+APEXX Solar Energy is a Makrana-based solar advisor and installer, founded by Abdul Salam Bhati. We help homes, offices and commercial projects go solar with clear advice and careful work.
+Founded by Abdul Salam Bhati Based in Makrana, Rajasthan Homes · Offices · Commercial Abdul Salam Bhati Founder, APEXX Solar Energy Our founder
+## Built in Makrana, for the people around us.
+APEXX Solar Energy was founded by Abdul Salam Bhati with one clear purpose: give people honest solar advice and dependable installation. He saw how confusing solar could feel for a first-time buyer — too many sizes, brands and subsidy claims. APEXX was built to make that decision simpler.
+From the first call, Abdul Salam and the team look at your roof, your daily load, your budget and your grid supply. Then we recommend a system that makes sense for you — off-grid, on-grid or on-grid with battery backup.
+We provide solar advice and installation for homes, offices and commercial projects, along with rooftop installation and maintenance. As a leading solar advisor based in Makrana, our focus is simple: quality installation, strong efficiency and support that stays local.
+“We believe good solar starts with the right advice, not the biggest system.”
+What we stand for
+## Four things we do not compromise on.
+Good work is built on clear promises. These guide every survey, quote and installation we handle.
+### Honest advice
+We recommend what fits your load and budget, even if that means a smaller system than you first expected.
+### Quality work
+Mounting, wiring and finishing are done to last in Rajasthan's strong sun and dusty winds.
+### Local support
+We are based in Makrana. When you need us after installation, help is just a phone call away.
+### Clear communication
+You know the system size, price, paperwork and timeline before the work starts. No surprises.
+What we do
+## Solar, handled end to end.
+From the first load estimate to long-term care, one local team takes responsibility.
+### Home solar
+Rooftop systems for houses, sized to your family's daily use. We help you choose off-grid, on-grid or battery-backed solar.
+### Office solar
+On-grid and battery-backed systems that trim running costs for offices, shops and small businesses without disrupting work.
+### Commercial projects
+Larger rooftop installations for commercial buildings, planned around your load, roof strength and working hours.
+### Rooftop installation
+Strong mounting structures, neat wiring, safe working practices and a clean handover of the completed system.
+### Subsidy & net-metering help
+Guidance with PM Surya Ghar applications, DISCOM formalities and net-meter coordination so the process feels manageable.
+### Maintenance
+Panel cleaning advice, system health checks and servicing to keep your generation steady through the seasons.
+How we work
+## Simple steps. No guesswork.
+You get a clear plan before any work begins, and a local team to call afterwards.
+01
+### Understand your need
+We start with your bill, appliances, roof and backup needs. A short conversation tells us a lot.
+02
+### Survey and propose
+We check shade, roof condition and structure, then give you a written system size and itemised quote.
+03
+### Install with care
+Our team installs the panels, inverter and wiring safely, and guides you through the required paperwork.
+04
+### Stay available
+After handover, we show you how to read your system and remain available for maintenance.
+Let's talk solar
+## Have a roof in mind? Let's check it.
+Call or WhatsApp us with your latest electricity bill. We will explain what size makes sense and what it may cost.
+Call 92149 86356 Send an enquiry
+
+---
+## Page: Government Schemes (/government-schemes.html)
+
+Home / Government Schemes
+# Government solar schemes, explained simply.
+What support can you get for a rooftop solar system in Rajasthan? Here is a clear summary of PM Surya Ghar: Muft Bijli Yojana and the reported Rajasthan top-up under Mukhyamantri Nishulk Bijli Yojana.
+Central subsidy up to ₹78,000 Scheme runs through 31 March 2027 Rajasthan top-up: up to ₹17,000 reported* ₹78,000Maximum central subsidy for systems above 3 kW 31 March 2027PM Surya Ghar scheme runs through this date Up to ₹17,000Reported Rajasthan top-up for eligible households* Central scheme
+## PM Surya Ghar: Muft Bijli Yojana
+A central government scheme for grid-connected rooftop solar in Indian homes. It gives a direct subsidy on the system cost. The scheme runs through 31 March 2027.
+₹30,000per kW for the first 2 kW ₹18,000per kW for the third kW ₹78,000total cap for systems above 3 kW
+### Subsidy slab
+PM Surya Ghar central subsidy for residential households System capacityCentral subsidy First 2 kW₹30,000 per kW Additional capacity up to 3 kW₹18,000 per kW Systems above 3 kWCapped at ₹78,000 in total Special category states / UTs10% higher per-kW subsidy For a 3 kW home system: ₹60,000 for the first 2 kW plus ₹18,000 for the third kW = ₹78,000. Rajasthan is not in the special-category list, so the standard central rates apply here. Group housing societies and RWAs have a separate slab of ₹18,000 per kW for common facilities, up to 500 kW.
+### Who can apply?
+- Residential households in India
+- An active electricity connection from the local DISCOM
+- A suitable, shadow-free rooftop
+- Installation by a vendor registered on the national portal
+### How the process usually runs
+- 1 Register on the national portalCreate an account on pmsuryaghar.gov.in and submit your application with your electricity connection details.
+- 2 Feasibility and approvalYour DISCOM checks the connection and sanctions a feasible system capacity.
+- 3 Install through a registered vendorChoose a registered vendor, confirm the panel and inverter models, warranty and quote, and complete the installation.
+- 4 Net meter and inspectionThe DISCOM installs a net meter and verifies the system after it is commissioned.
+- 5 Subsidy is creditedThe central subsidy is released directly to your bank account, as per scheme rules. It is not a cash discount from APEXX.
+Visit official portal ↗ Ask us to check my eligibility
+### Scheme at a glance
+31 March 2027closing date
+- Central subsidy for grid-connected residential rooftop solar
+- Up to ₹78,000 for systems above 3 kW
+- 10% higher per kW in special-category states and UTs
+- Subsidy is credited to the consumer's bank account
+Always confirm current terms on the national portal before you pay any vendor.
+### Not sure what fits your roof?
+Use our load calculator to get a starting system size. Then talk to us for a site survey.
+### Documents usually needed
+- Latest electricity bill
+- Aadhaar or other ID proof
+- Proof of roof ownership
+- Bank passbook or cancelled cheque
+Requirements can change. Confirm the current list before you apply.
+Rajasthan context
+## Mukhyamantri Nishulk Bijli Yojana
+Rajasthan's Mukhyamantri Nishulk Bijli Yojana is the state's free-electricity scheme for eligible households. Households in lower-consumption or free-unit brackets — around 150 units per month, typically linked to a 1.1 kW solar setup — have been cited as eligible for additional state assistance.
+Reported top-ups are up to ₹17,000 per eligible household. This is a state top-up on top of the central PM Surya Ghar subsidy. Exact caps, quotas and eligibility depend on active state government notices and your DISCOM records.
+State top-up rules can change. Treat the ₹17,000 figure as reported context, not a guarantee. Confirm your eligibility against the latest state notice or with your DISCOM before you commit to a system.
+### Illustrative total support
+Illustrative central and Rajasthan state solar subsidy totals Typical system size Central: PM Surya Ghar Possible state top-up* Illustrative total* 1.1 kW₹33,000Up to ₹17,000Up to ₹50,000 2 kW₹60,000Up to ₹17,000Up to ₹77,000 3 kW and above₹78,000Up to ₹17,000Up to ₹95,000 Illustration only. Central amounts use standard PM Surya Ghar rates. The state top-up applies only if you meet the active eligibility rules, and the state may set caps, quotas or conditions. Do not treat this table as a promise of payment.
+### What to check before you pay
+- Your name on the electricity connection and Aadhaar match
+- Your monthly consumption falls in the eligible bracket
+- The vendor explains the application and net-meter process in writing
+- Subsidy amounts and timelines are written into your quote
+Check my eligibility on WhatsApp Talk to our team
+### In simple words
+- Central scheme: PM Surya Ghar, open through 31 March 2027.
+- State context: Mukhyamantri Nishulk Bijli Yojana.
+- Typical cited size: around 1.1 kW for low-use homes.
+- Reported top-up: up to ₹17,000, subject to state notices.
+### Our role
+We help you understand the schemes, estimate your load, prepare documents and coordinate installation and net metering. Subsidy is paid by the government as per its rules — not by APEXX.
+Common questions
+## Questions about subsidy and schemes.
+Short answers to the things people ask us most. For your own case, call or WhatsApp us.
+Is the PM Surya Ghar subsidy paid to me or to the installer? For eligible residential rooftop systems, the central subsidy is released to the consumer's bank account after commissioning and net-meter verification, as per scheme rules. APEXX does not keep your subsidy. Always check the payment terms in your quote.
+PM Surya Ghar's residential central subsidy is for eligible grid-connected rooftop solar systems. An off-grid system without a grid connection does not qualify for this central subsidy. Ask us to check whether a battery-backed on-grid setup meets the scheme rules for your case.
+The 10% higher per-kW central subsidy applies to special-category states and UTs listed in the scheme guidelines. Rajasthan is not in that list, so the standard central rates apply here. Any separate Rajasthan top-up is different from this 10% bump.
+No. It is reported assistance for eligible households under Mukhyamantri Nishulk Bijli Yojana. Eligibility, caps and quotas depend on active state notices. Confirm with your DISCOM or the current state guidelines before you plan around it.
+The scheme route is built around an application on the national portal, a registered vendor and verification by the DISCOM. Self-installed systems generally do not get the central subsidy. Talk to us and we will explain the current approved process.
+A recent electricity bill, Aadhaar or another ID proof, proof of roof ownership, bank details and a mobile number linked to Aadhaar are commonly asked for. Requirements can change, so confirm the current list on the national portal or with us.
+The central scheme is mainly for eligible grid-connected rooftop solar. A battery inverter adds cost and may not be covered by the standard subsidy. Ask us for a clear split of subsidised and non-subsidised items before you decide.
+Last reviewed: 27 December 2026. This page is a plain-language summary for APEXX Solar Energy customers. Scheme rules, subsidy rates and state top-ups can change. Always verify on the official PM Surya Ghar portal and with your DISCOM or the current Rajasthan government notice.
+Let's check your case
+## Want to know what you qualify for?
+Send us your latest electricity bill on WhatsApp. We will help you understand the likely system size, subsidy route and next steps.
+Send bill on WhatsApp Call 92149 86356
+
+---
+## Page: Things to Know About Solar (/things-to-know.html)
+
+Home / Things to Know
+# Solar, without the confusion.
+A practical guide to rooftop solar for homes and businesses in Makrana and Rajasthan — how it works, which system to pick, what changes the price and how to care for it.
+How solar works Compare system types Installer checklist How solar works Compare systems System size Installation Maintenance Installer checklist Glossary FAQs The basics
+## How rooftop solar works.
+Solar panels make electricity from sunlight. The rest of the system moves that electricity safely to your lights, fans and machines. Here is the simple version.
+Step 01
+### Panels catch the sun
+Solar panels on your roof turn sunlight into DC electricity. They work best on a shadow-free roof that faces south or south-west.
+Step 02
+### Inverter converts the power
+The inverter changes DC into regular 230 V AC power that runs your lights, fans, AC, cooler and other appliances.
+Step 03
+### Your home uses it first
+Whatever your home needs at that moment is used first. Surplus power then goes to the grid, a battery, or both.
+Step 04
+### Battery stores for later
+An on-grid plus battery system stores extra solar so you have backup during power cuts or after sunset.
+Net metering: in an on-grid system, a special meter tracks the units you draw from the DISCOM and the units you send back. Export credits are adjusted in your bill as per your DISCOM's current rules.
+Choose a system
+## Off-grid, on-grid or battery inverter?
+All three use solar panels. The difference is where the power goes and what happens when the grid fails.
+Swipe the table sideways to compare all three systems →
+Comparison of off-grid, on-grid and on-grid plus battery solar systems What matters Off-Grid No grid needed On-Grid Direct bill savings On-Grid + Battery Inverter Savings + backup Grid connection Not needed Required Required Backup during power cuts Yes, within battery capacity No Yes, within battery capacity What happens to extra units? Stored in the battery bank Exported to the grid for net-meter credits Stored in the battery or exported to the grid Best for Farms, remote homes, places with weak or no grid supply Homes, offices and shops with steady supply Homes and businesses that face frequent power cuts Starting price From ₹45,000 / kW From ₹60,000 / kW From ₹70,000 / kW Central subsidy Usually not eligible Possible under PM Surya Ghar, if eligible Ask us to check the eligible configuration Starting prices are per kilowatt and vary with panel brand, inverter, battery, mounting structure and site conditions. Subsidy depends on system type and eligibility. Read the government schemes guide for details.
+Right-size it
+## What size system do you need?
+System size depends on two things: how many watts run at the same time (connected load) and how many units you use in a day (energy need).
+1 kWcan generate roughly 4 units a day under good Rajasthan sun 70–100 sq ftshadow-free roof area per kW, depending on panels and layout 0.5 kWstep we round calculator suggestions up to; the final size follows a survey
+### Try the load calculator
+Add your bulbs, tubelight, AC, cooler, press, refrigerator and other appliances. It adds up your overall load and suggests on-grid and on-grid plus battery sizes in seconds.
+A 1 kW system means 1,000 watts of panel capacity. It is not the same as a 1 kVA inverter. A site survey confirms the right panel count, inverter rating and battery capacity for your roof.
+Installation
+## From first call to switch-on.
+Most rooftop jobs follow the same path. Timelines depend on DISCOM approvals, net-meter availability and site readiness.
+- 1 Call or WhatsApp usShare your latest electricity bill and the appliances you run. We get a first idea of your load and goals.
+- 2 Site survey and written proposalWe check the roof, shade, structure, wiring route and connected load. Then you get a system size, brand details and itemised quote.
+- 3 Application and approvalFor grid-connected systems, the application goes through the national portal and DISCOM process. We help you prepare the documents and follow up.
+- 4 Installation and net meterThe team installs the panels, mounting structure, inverter and wiring. The DISCOM installs and checks the net meter where applicable.
+- 5 Handover and supportWe show you how to read your inverter and monitor generation. Then we stay available for maintenance and questions.
+Material delivery and net-meter timelines can vary by DISCOM and location. Ask for a written schedule with your quote so you know what to expect.
+Care and maintenance
+## Care that keeps units coming.
+Solar panels are low-maintenance, not no-maintenance. A little attention goes a long way in dusty Rajasthan conditions.
+### Wash gently, early
+Rinse panels with clean water in the early morning or evening. Avoid harsh scrubbing and never use a high-pressure jet on the frame.
+### Keep shade away
+Trim branches and move water tanks or other objects that cast shadows on the panels during the productive hours of the day.
+### Watch your generation
+Check the inverter display or monitoring app at the same time each week. A sudden drop is an early warning worth acting on.
+### Book a yearly check
+Get connections, mounting bolts, earthing and inverter health checked by a qualified technician once a year.
+Safety first: do not walk or stand on the panels. If your installer advises it, switch off the system before cleaning. Use a qualified technician for electrical work.
+Before you pay
+## Six questions to ask any solar installer.
+A good quote is clear, itemised and honest about what is included. Ask these before you pay an advance.
+- What exactly is in the written quote — panel brand and wattage, inverter model, mounting structure, wiring, earthing and net meter?
+- Who handles the subsidy application and net-meter process, and what happens if approval is delayed?
+- What are the product warranties, and who honours them after installation?
+- What monthly generation in units should I expect, and on what assumptions about sun and shade?
+- Is maintenance included? If yes, for how long and what exactly does it cover?
+- Is there a local contact for service after installation, and how quickly do they respond?
+### Get answers in writing.
+We put the system size, brands, price, subsidy help and next steps in one clear proposal — so you can compare properly.
+Plain-language glossary
+## Solar words, made simple.
+Six terms that come up in almost every solar conversation.
+kW (kilowatt) A measure of power capacity. A 3 kW system has 3,000 watts of solar panels. It tells you how big the system is, not how much energy it makes. kWh (kilowatt-hour) The unit on your electricity bill, often called one “unit”. A 1,000 W appliance running for one hour uses 1 kWh. Net meter A meter that records both the electricity you draw from the grid and the solar units you send back. Export credits are adjusted in your bill. Inverter The box that converts DC power from the solar panels into AC power for your appliances. A hybrid or battery inverter can also manage a battery. Connected load The total wattage of all appliances that can run at the same time. It helps decide inverter rating, wiring and backup capacity. Battery bank A group of batteries that stores solar energy for later use. Its capacity decides how long your essential appliances can run during a power cut. Common questions
+## Solar FAQs.
+Straight answers to the questions we hear most often in Makrana.
+How many units does 1 kW of solar generate in Rajasthan? Under good sun, a 1 kW rooftop system can generate roughly 4 units a day on average across the year. Dust, heat, shade and panel orientation affect the actual number. Treat this as a planning figure, not a guarantee.
+A standard on-grid system shuts down when the grid fails, as a safety feature for line workers. If you need backup, choose an on-grid plus battery inverter or an off-grid system.
+As a guide, keep about 70–100 sq ft of shadow-free roof per kW. Modern panels are more efficient, so the exact area depends on the module you choose and how the panels are arranged.
+You can rinse them gently with clean water in the early morning or evening, if it is safe to reach the roof. Many homes prefer an annual service visit plus a few careful washes in dusty months.
+Sometimes. It depends on whether your inverter is hybrid-ready and whether the battery and inverter match. Ask us to check your equipment before you buy a battery later.
+Under net metering, the DISCOM tracks import and export through a net meter. Export credits are adjusted in your bill as per the DISCOM's current rules.
+Makrana gets strong sunshine for most of the year, so rooftop solar usually produces well. The right answer for you depends on your bill, roof, shade and system type. A site survey gives you a clear picture.
+This guide is general information for homes and businesses in Rajasthan. It is not a substitute for a site survey, manufacturer instructions or current DISCOM and government rules. Last reviewed: 27 December 2026.
+Still have a question?
+## Let's look at your roof together.
+Call or WhatsApp us with your latest bill. We will tell you what size fits, which system suits your needs and what it may cost.
+Call 92149 86356 Ask on WhatsApp
+
+---
+## Page: Contact Us (/contact.html)
+
+Home / Contact Us
+# Let's talk about your roof.
+Call, WhatsApp or send the short form below. Tell us a little about your home or project and we will help you choose the right solar system.
+Call 92149 86356 WhatsApp available Makrana, Rajasthan 341505 Call or WhatsApp +91 92149 86356 Speak directly with our team in Makrana. Share your latest bill or ask any solar question.
+Visit us
+### APEXX Solar Energy
+What to send: your latest electricity bill, the appliances you run and a photo of your roof if possible. It helps us give a faster, more useful answer.
+## Tell us what you need.
+Fill in the form and we will open WhatsApp with your details ready to send. Nothing is stored on this website.
+Makrana, Rajasthan 341505 Homes, offices and commercial projects Advice, installation and maintenance
+
+---
+## Page: Privacy Policy (/privacy-policy.html)
+
+Home / Privacy Policy
+# Privacy Policy.
+How APEXX Solar Energy handles the information you share with us through this website, phone calls and WhatsApp.
+Effective: 27 December 2026 Questions? Call 92149 86356
+## On this page
+- Who we are
+- Information you share
+- How we use it
+- WhatsApp and calls
+- Cookies and hosting
+- When we share
+- Storage and security
+- How long we keep it
+- Your choices
+- Third-party links
+- Children's privacy
+- Changes to this policy
+- Contact us
+This Privacy Policy explains how APEXX Solar Energy (“APEXX”, “we”, “us”) handles personal information collected through this website and through phone or WhatsApp conversations linked to it. By using this website, you agree to this policy.
+## 1. Who we are
+APEXX Solar Energy is a solar advisory and installation business founded by Abdul Salam Bhati and based in Makrana, Rajasthan 341505, India. We provide solar advice, installation, subsidy guidance and maintenance for homes, offices and commercial projects.
+For any question about this policy or your personal information, call or WhatsApp us on +91 92149 86356.
+## 2. Information you share with us
+We collect only what you choose to give us. This may include:
+- Your name, mobile number and city or village.
+- The type of system or service you are interested in.
+- Your average monthly electricity bill and the message you write to us.
+- Details you share during a call, on WhatsApp, during a site survey or while we prepare your quote and installation.
+- Photos or documents you send us, such as an electricity bill, roof photos or papers needed for a subsidy application.
+Our contact form does not store your details on a server. When you press “Send on WhatsApp”, the form prepares a message on your device and opens WhatsApp so you can review and send it yourself. We receive your message only if you send it.
+## 3. How we use your information
+We use the information you share to:
+- Respond to your enquiry and answer your questions.
+- Prepare a system estimate, quote or site survey.
+- Arrange installation, commissioning and maintenance.
+- Help with subsidy, net-metering or DISCOM paperwork when you ask us to.
+- Keep records of your job and honour service commitments.
+- Meet legal, tax, accounting or regulatory requirements.
+We do not sell or rent your personal information. We do not use your details for automated decision-making or profiling.
+## 4. WhatsApp and phone calls
+When you contact us on WhatsApp, your message passes through WhatsApp's service, which is operated by Meta and has its own privacy terms. Your phone number and WhatsApp profile name are visible to us. Please do not send sensitive documents on WhatsApp unless you are comfortable doing so.
+If you call us, our team may note your name, number and the details of your enquiry so we can follow up or provide the service you requested.
+## 5. Cookies, analytics and hosting
+This website does not set advertising or analytics cookies, and we do not use third-party tracking tools. The load calculator runs entirely in your browser; the appliance numbers you enter are not sent to us.
+Our web host may automatically record basic technical information in server logs, such as IP address, browser type, device type, referring page and pages visited. These logs help keep the site secure and working properly.
+Our pages load fonts from Google Fonts and contain links to WhatsApp, Google Maps and government portals. When your browser connects to those services, they may receive technical data such as your IP address, as described in their own privacy policies.
+## 6. When we share information
+We do not sell your personal information. We may share limited details only when needed, for example:
+- With our team members or installation and service partners so we can deliver your job.
+- With government portals, DISCOMs, vendors or agencies when you ask us to help with a subsidy, net-metering or registration process.
+- With service providers who support our work, such as our web host, WhatsApp, or professional advisers, subject to appropriate confidentiality.
+- When required by law, a court order or a lawful authority, or when needed to protect our legal rights.
+We share only the information reasonably needed for that purpose.
+## 7. Storage and security
+We keep enquiry and project records in our business phone, WhatsApp, and paper or digital files. We take reasonable steps to protect them, including limiting access to people who need the information to serve you.
+No method of storage or transmission is completely secure. We cannot promise absolute security, but we work to protect your information against loss, misuse and unauthorised access.
+## 8. How long we keep information
+We keep enquiry and project records for as long as needed to respond to you, deliver the service, honour warranties and meet legal, tax or DISCOM requirements. When a record is no longer needed, we delete or anonymise it where practical.
+## 9. Your choices and rights
+You can contact us to:
+- Ask what personal information we hold about you.
+- Ask us to correct information that is wrong or incomplete.
+- Ask us to delete your information where no legal or service reason requires us to keep it.
+- Withdraw consent to non-essential calls or messages at any time.
+Call or WhatsApp +91 92149 86356 to make a request. We may need to verify your identity before we act on it. Some records may need to be kept for legal or warranty reasons even after a deletion request.
+## 10. Third-party links
+This website links to third-party websites and services, including the PM Surya Ghar national portal, Google Maps and brand partner pages. We are not responsible for their content or privacy practices. We encourage you to read their privacy policies before sharing personal information with them.
+## 11. Children's privacy
+This website and our services are meant for adults. We do not knowingly collect personal information from children under 18. If you believe a child has shared personal information with us, please contact us and we will delete it.
+## 12. Changes to this policy
+We may update this policy to reflect changes in our practices, website features or the law. The updated version will be posted on this page with a new effective date. Please review it from time to time.
+## 13. Contact us
+For questions about this Privacy Policy or how we handle your information, reach us here:
+APEXX Solar Energy Makrana, Rajasthan 341505, India Phone / WhatsApp: +91 92149 86356
