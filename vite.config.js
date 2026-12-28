@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 const page = (name) => fileURLToPath(new URL(`./${name}`, import.meta.url));
 
 export default defineConfig({
-  base: '/Apexxsolar/',
+  base: process.env.VITE_BASE || (process.env.VERCEL ? '/' : '/Apexxsolar/'),
   server: {
     host: '0.0.0.0',
     port: 3000,
