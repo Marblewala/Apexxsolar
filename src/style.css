@@ -1662,6 +1662,19 @@ input[type='number']::-webkit-inner-spin-button {
   background: linear-gradient(135deg, rgba(124, 214, 168, 0.13), rgba(255, 255, 255, 0.05));
 }
 
+.reco-avgload {
+  border-color: rgba(95, 209, 192, 0.3);
+  background: linear-gradient(135deg, rgba(95, 209, 192, 0.14), rgba(255, 255, 255, 0.05));
+}
+
+.reco-saving {
+  margin-top: 4px;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
 .reco-top {
   display: flex;
   align-items: center;

@@ -183,14 +183,21 @@ function initCalculator() {
     const averageKw = dailyKwh / 24;
     const onGridKw = dailyKwh > 0 ? Math.max(1, roundUpHalf(dailyKwh / ONGRID_YIELD)) : 0;
     const hybridKw = dailyKwh > 0 ? Math.max(1, roundUpHalf(dailyKwh / HYBRID_YIELD)) : 0;
+    // Suggested capacity based on average load (×2.1). Formula is not shown to the user.
+    const avgLoadKw = dailyKwh > 0 ? Math.max(1, roundUpHalf(averageKw * 2.1)) : 0;
     const onGridGenKwh = onGridKw * ONGRID_YIELD;
     const hybridGenKwh = hybridKw * HYBRID_YIELD;
+    const avgLoadGenKwh = avgLoadKw * ONGRID_YIELD;
     const tariff = readNumber('tariff');
     const monthlyUnits = dailyKwh * DAYS_PER_MONTH;
     const currentBill = roundUnits(monthlyUnits) * tariff;
-    // Savings follow the suggested on-grid system's generation, not the full daily use.
+    // Savings follow the suggested systems' generation, not the full daily use.
     const onGridMonthlyUnits = onGridGenKwh * DAYS_PER_MONTH;
+    const hybridMonthlyUnits = hybridGenKwh * DAYS_PER_MONTH;
+    const avgLoadMonthlyUnits = avgLoadGenKwh * DAYS_PER_MONTH;
     const monthlySaving = roundUnits(onGridMonthlyUnits) * tariff;
+    const hybridSaving = roundUnits(hybridMonthlyUnits) * tariff;
+    const avgLoadSaving = roundUnits(avgLoadMonthlyUnits) * tariff;
 
     const averageEl = document.getElementById('resAverage');
     const connectedEl = document.getElementById('resConnected');
@@ -201,6 +208,12 @@ function initCalculator() {
     const hybridGenEl = document.getElementById('resHybridGen');
     const onGridCostEl = document.getElementById('resOnGridCost');
     const hybridCostEl = document.getElementById('resHybridCost');
+    const avgLoadKwEl = document.getElementById('resAvgLoadKw');
+    const avgLoadGenEl = document.getElementById('resAvgLoadGen');
+    const avgLoadCostEl = document.getElementById('resAvgLoadCost');
+    const onGridSavingEl = document.getElementById('resOnGridSaving');
+    const hybridSavingEl = document.getElementById('resHybridSaving');
+    const avgLoadSavingEl = document.getElementById('resAvgLoadSaving');
     const monthlyEl = document.getElementById('resMonthly');
     const billEl = document.getElementById('resBill');
     const savingEl = document.getElementById('resSaving');
@@ -225,17 +238,29 @@ function initCalculator() {
     if (dailyKwh > 0) {
       if (onGridKwEl) onGridKwEl.textContent = onGridKw.toFixed(1);
       if (hybridKwEl) hybridKwEl.textContent = hybridKw.toFixed(1);
+      if (avgLoadKwEl) avgLoadKwEl.textContent = avgLoadKw.toFixed(1);
       if (onGridGenEl) onGridGenEl.textContent = `Generates about ${formatEnergy(onGridGenKwh)} kWh/day`;
       if (hybridGenEl) hybridGenEl.textContent = `Generates about ${formatEnergy(hybridGenKwh)} kWh/day`;
+      if (avgLoadGenEl) avgLoadGenEl.textContent = `Generates about ${formatEnergy(avgLoadGenKwh)} kWh/day`;
       if (onGridCostEl) onGridCostEl.textContent = `Est. cost from ${formatRupees(onGridKw * RATE_ONGRID)}`;
       if (hybridCostEl) hybridCostEl.textContent = `Est. cost from ${formatRupees(hybridKw * RATE_HYBRID)}`;
+      if (avgLoadCostEl) avgLoadCostEl.textContent = `Est. cost from ${formatRupees(avgLoadKw * RATE_ONGRID)}`;
+      if (onGridSavingEl) onGridSavingEl.textContent = tariff > 0 ? `Est. monthly bill saving: ${formatRupees(monthlySaving)}` : 'Enter tariff to see saving';
+      if (hybridSavingEl) hybridSavingEl.textContent = tariff > 0 ? `Est. monthly bill saving: ${formatRupees(hybridSaving)}` : 'Enter tariff to see saving';
+      if (avgLoadSavingEl) avgLoadSavingEl.textContent = tariff > 0 ? `Est. monthly bill saving: ${formatRupees(avgLoadSaving)}` : 'Enter tariff to see saving';
     } else {
       if (onGridKwEl) onGridKwEl.textContent = '—';
       if (hybridKwEl) hybridKwEl.textContent = '—';
+      if (avgLoadKwEl) avgLoadKwEl.textContent = '—';
       if (onGridGenEl) onGridGenEl.textContent = 'Add an appliance to see generation';
       if (hybridGenEl) hybridGenEl.textContent = 'Add an appliance to see generation';
+      if (avgLoadGenEl) avgLoadGenEl.textContent = 'Add an appliance to see generation';
       if (onGridCostEl) onGridCostEl.textContent = 'Add an appliance to see a size';
       if (hybridCostEl) hybridCostEl.textContent = 'Add an appliance to see a size';
+      if (avgLoadCostEl) avgLoadCostEl.textContent = 'Add an appliance to see a size';
+      if (onGridSavingEl) onGridSavingEl.textContent = 'Add an appliance to see saving';
+      if (hybridSavingEl) hybridSavingEl.textContent = 'Add an appliance to see saving';
+      if (avgLoadSavingEl) avgLoadSavingEl.textContent = 'Add an appliance to see saving';
     }
 
     // Energy mix bar + legend (top four uses, the rest grouped as "Other")
@@ -303,6 +328,7 @@ function initCalculator() {
           '',
           `Suggested On-Grid Solar: ${onGridKw.toFixed(1)} kW to generate about ${formatEnergy(onGridGenKwh)} kWh/day (estimated from ${formatRupees(onGridKw * RATE_ONGRID)})`,
           `Suggested On-Grid + Battery Inverter: ${hybridKw.toFixed(1)} kW to generate about ${formatEnergy(hybridGenKwh)} kWh/day (estimated from ${formatRupees(hybridKw * RATE_HYBRID)})`,
+          `Suggested based on average load: ${avgLoadKw.toFixed(1)} kW to generate about ${formatEnergy(avgLoadGenKwh)} kWh/day (estimated from ${formatRupees(avgLoadKw * RATE_ONGRID)})`,
           '',
           'Please review my solar requirement.',
         ].join('\n');
@@ -318,13 +344,17 @@ function initCalculator() {
       connectedKw,
       onGridKw,
       hybridKw,
+      avgLoadKw,
       onGridGenKwh,
       hybridGenKwh,
+      avgLoadGenKwh,
       tariff,
       monthlyUnits,
       currentBill,
       onGridMonthlyUnits,
       monthlySaving,
+      hybridSaving,
+      avgLoadSaving,
     };
   };
 
@@ -401,7 +431,7 @@ function initCalculator() {
           summary.tariff > 0
             ? `Electricity tariff ${formatTariff(summary.tariff)} per unit. Estimated current monthly bill ${formatRupees(summary.currentBill)}. Estimated monthly bill savings from the suggested on-grid system, generating about ${formatUnits(summary.onGridMonthlyUnits)} units a month, ${formatRupees(summary.monthlySaving)}.`
             : 'Electricity tariff not entered, so the bill and savings are not estimated.';
-        announce.textContent = `Average load ${formatKw(summary.averageKw)} kilowatts. Daily requirement ${formatEnergy(summary.dailyKwh)} kilowatt hours per day. Monthly units ${formatUnits(summary.monthlyUnits)} over 30 days. Connected load ${summary.connectedKw.toFixed(2)} kilowatts. ${billText} Suggested on-grid system ${summary.onGridKw.toFixed(1)} kilowatts, generating about ${formatEnergy(summary.onGridGenKwh)} kilowatt hours per day. Suggested on-grid plus battery system ${summary.hybridKw.toFixed(1)} kilowatts, generating about ${formatEnergy(summary.hybridGenKwh)} kilowatt hours per day.`;
+        announce.textContent = `Average load ${formatKw(summary.averageKw)} kilowatts. Daily requirement ${formatEnergy(summary.dailyKwh)} kilowatt hours per day. Monthly units ${formatUnits(summary.monthlyUnits)} over 30 days. Connected load ${summary.connectedKw.toFixed(2)} kilowatts. ${billText} Suggested on-grid system ${summary.onGridKw.toFixed(1)} kilowatts, generating about ${formatEnergy(summary.onGridGenKwh)} kilowatt hours per day. Suggested on-grid plus battery system ${summary.hybridKw.toFixed(1)} kilowatts, generating about ${formatEnergy(summary.hybridGenKwh)} kilowatt hours per day. Suggested based on average load ${summary.avgLoadKw.toFixed(1)} kilowatts, generating about ${formatEnergy(summary.avgLoadGenKwh)} kilowatt hours per day. Estimated monthly bill saving from that system ${formatRupees(summary.avgLoadSaving)}.`;
       } else {
         announce.textContent = 'Add at least one appliance to calculate your solar requirement.';
       }
